@@ -1,0 +1,55 @@
+{
+  "summary": {
+    "total_missing_docs": 5,
+    "high": 4,
+    "medium": 1,
+    "low": 0
+  },
+  "details": [
+    {
+      "id": 1,
+      "code_file": "input.ts",
+      "feature": "Module Overview / Cache System",
+      "issue_type": "Missing Documentation",
+      "severity": "High",
+      "description": "The README.md did not explain what the utility library provides or mention caching capabilities. The module exports cache management functions but provides no overview of functionality, use cases, or features.",
+      "fix_summary": "Added 'Features' section explaining the cache management system, its purpose, and benefits. Updated module description from generic 'helper utilities' to specifically mention 'in-memory caching functionality'."
+    },
+    {
+      "id": 2,
+      "code_file": "input.ts",
+      "feature": "CacheOptions interface",
+      "issue_type": "Missing Documentation",
+      "severity": "High",
+      "description": "The CacheOptions interface is exported but completely undocumented. No explanation of the 'ttl' property, its units (milliseconds assumed but not stated), or how it affects cache behavior.",
+      "fix_summary": "Added comprehensive 'CacheOptions' section with type definition, property descriptions, and usage example. Explicitly documented that ttl is in milliseconds."
+    },
+    {
+      "id": 3,
+      "code_file": "input.ts",
+      "feature": "setCache<T>() function",
+      "issue_type": "Missing Documentation",
+      "severity": "High",
+      "description": "The setCache function is exported as a public API but lacks documentation. No explanation of parameters, return type, behavior, or how expiration calculation works. No usage examples provided.",
+      "fix_summary": "Added detailed 'setCache<T>()' section with parameters, return type, behavioral notes, and three practical usage examples showing how to cache different data types."
+    },
+    {
+      "id": 4,
+      "code_file": "input.ts",
+      "feature": "getCache<T>() function",
+      "issue_type": "Missing Documentation",
+      "severity": "High",
+      "description": "The getCache function is exported as a public API but completely undocumented. No explanation of type safety, expiration checking logic, automatic deletion behavior, or what happens when cache misses occur.",
+      "fix_summary": "Added comprehensive 'getCache<T>()' section documenting parameters, return types (T | null), detailed behavior explanation including expiration checking and auto-deletion, plus practical type-safe examples."
+    },
+    {
+      "id": 5,
+      "code_file": "input.ts",
+      "feature": "clearCache() function",
+      "issue_type": "Missing Documentation",
+      "severity": "Medium",
+      "description": "The clearCache function is exported but lacks documentation. While a simple function, it has no explanation of its purpose, behavior, or use cases.",
+      "fix_summary": "Added 'clearCache()' section with parameter documentation (none), return type (void), behavior description, and practical usage example."
+    }
+  ]
+}

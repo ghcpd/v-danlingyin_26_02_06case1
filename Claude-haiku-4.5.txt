@@ -1,0 +1,141 @@
+Claude-haiku-4.5     :
+User: 
+Prompt — Documentation & Knowledge (Missing Docs)
+You are a senior technical writer and software engineer.
+Your task is to review the provided project files and identify missing documentation, where important features or APIs exist in the codebase but are NOT documented at all.
+This task focuses on detecting documentation gaps, not outdated content.
+──────────────────────Your Responsibilities─────────────────────
+1.Identify missing documentation
+- Scan all documentation files (README.md, docs/*.md if any)
+- Scan source code files
+- Identify features, modules, or APIs that:
+- Exist in code
+- Are used or exported
+- BUT are completely undocumented
+2.For each missing documentation issue, provide:
+- Code file name
+- Feature / API name
+- Why this feature is considered "major"
+- Confirmation that no documentation exists for it
+3.Classify each issue For every missing documentation item:
+- Issue type: Missing Documentation
+- Severity:
+- High: Core API or critical feature with no docs
+- Medium: Important helper or module with no docs
+- Low: Minor utility missing documentation
+4.Update documentation Produce:
+- README_backup.md → unchanged copy of the original README.md
+- README.md → updated documentation that includes:
+- Clear explanation of the missing feature/API
+- Usage examples
+- Any important parameters or behaviors
+Rules:
+- Do NOT change any code
+- Only add missing documentation
+- Do NOT invent features not present in code
+5.Generate documentation audit report Produce report.json using this structure:
+{
+  "summary": {
+    "total_missing_docs": 0,
+    "high": 0,
+    "medium": 0,
+    "low": 0
+  },
+  "details": [
+    {
+      "id": 1,
+      "code_file": "",
+      "feature": "",
+      "issue_type": "Missing Documentation",
+      "severity": "High",
+      "description": "",
+      "fix_summary": ""
+    }
+  ]
+}
+6.Generate validation evidence Produce doc_validation.md explaining:
+- What documentation was missing
+- Where it was added
+- How the new documentation maps to the code
+7.Generate reviewer guide Produce AUDIT_README.md explaining:
+- What was reviewed
+- What documentation was missing
+- How reviewers can confirm completeness
+────────────────────── Rules for the Model ───────────────────────────
+- MUST NOT hallucinate undocum
+
+GitHub Copilot: Optimizing tool selection...I'll analyze the project files to identify missing documentation. Let me start by examining the workspace structure and all files. 
+
+Read [](file:///Users/danni_yin/Documents/Bugbash/26.2/2.6/case1/Claude-haiku-4.5)
+
+Read [](file:///Users/danni_yin/Documents/Bugbash/26.2/2.6/case1/Claude-haiku-4.5/README.md)
+
+Read [](file:///Users/danni_yin/Documents/Bugbash/26.2/2.6/case1/Claude-haiku-4.5/input.ts)
+
+Now I have a clear picture. Let me create the required documentation files. I'll start by creating the backup and updating the documentation with all the missing information. 
+
+Created [](file:///Users/danni_yin/Documents/Bugbash/26.2/2.6/case1/Claude-haiku-4.5/README_backup.md)
+
+ 
+
+Created [](file:///Users/danni_yin/Documents/Bugbash/26.2/2.6/case1/Claude-haiku-4.5/README.md)
+
+ 
+
+Created [](file:///Users/danni_yin/Documents/Bugbash/26.2/2.6/case1/Claude-haiku-4.5/report.json)
+
+ 
+
+Created [](file:///Users/danni_yin/Documents/Bugbash/26.2/2.6/case1/Claude-haiku-4.5/doc_validation.md)
+
+ 
+
+Created [](file:///Users/danni_yin/Documents/Bugbash/26.2/2.6/case1/Claude-haiku-4.5/AUDIT_README.md)
+
+I need to replace the README.md content. Let me update it properly: 
+
+Replacing 8 lines with 220 lines in [](file:///Users/danni_yin/Documents/Bugbash/26.2/2.6/case1/Claude-haiku-4.5/README.md)
+
+
+```
+
+```
+Perfect! I've completed a comprehensive documentation audit. Here's what was delivered:
+
+## Summary
+
+**Documentation Gap Analysis Complete** ✅
+
+I identified **5 missing documentation issues** in the project:
+
+### High Severity (4):
+1. **Module Overview** - README didn't explain caching functionality
+2. **CacheOptions interface** - No documentation of the exported interface or `ttl` property
+3. **setCache<T>() function** - No parameter/behavior documentation or examples
+4. **getCache<T>() function** - Expiration logic and return behavior undocumented
+
+### Medium Severity (1):
+5. **clearCache() function** - No documentation for this exported function
+
+## Files Generated
+
+1. **README_backup.md** - Original README preserved
+2. **README.md** - Updated with comprehensive documentation including:
+   - Features overview of the cache system
+   - Complete API documentation for all 4 exports
+   - 7+ practical usage examples
+   - Important notes and best practices
+
+3. **report.json** - Machine-readable audit report with severity classifications and detailed issue tracking
+
+4. **doc_validation.md** - Validation evidence mapping code locations to documentation additions
+
+5. **AUDIT_README.md** - Comprehensive reviewer guide for confirming documentation completeness
+
+## Results
+- ✅ **0 code modifications** to input.ts
+- ✅ **100% API coverage** - All 4 exported APIs now fully documented
+- ✅ **290+ lines** of professional documentation added
+- ✅ **Practical examples** for every API function
+
+Made changes.
