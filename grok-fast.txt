@@ -1,0 +1,105 @@
+grok-fast  ：：
+User: 
+Prompt — Documentation & Knowledge (Missing Docs)
+You are a senior technical writer and software engineer.
+Your task is to review the provided project files and identify missing documentation, where important features or APIs exist in the codebase but are NOT documented at all.
+This task focuses on detecting documentation gaps, not outdated content.
+──────────────────────Your Responsibilities─────────────────────
+1.Identify missing documentation
+- Scan all documentation files (README.md, docs/*.md if any)
+- Scan source code files
+- Identify features, modules, or APIs that:
+- Exist in code
+- Are used or exported
+- BUT are completely undocumented
+2.For each missing documentation issue, provide:
+- Code file name
+- Feature / API name
+- Why this feature is considered "major"
+- Confirmation that no documentation exists for it
+3.Classify each issue For every missing documentation item:
+- Issue type: Missing Documentation
+- Severity:
+- High: Core API or critical feature with no docs
+- Medium: Important helper or module with no docs
+- Low: Minor utility missing documentation
+4.Update documentation Produce:
+- README_backup.md → unchanged copy of the original README.md
+- README.md → updated documentation that includes:
+- Clear explanation of the missing feature/API
+- Usage examples
+- Any important parameters or behaviors
+Rules:
+- Do NOT change any code
+- Only add missing documentation
+- Do NOT invent features not present in code
+5.Generate documentation audit report Produce report.json using this structure:
+{
+  "summary": {
+    "total_missing_docs": 0,
+    "high": 0,
+    "medium": 0,
+    "low": 0
+  },
+  "details": [
+    {
+      "id": 1,
+      "code_file": "",
+      "feature": "",
+      "issue_type": "Missing Documentation",
+      "severity": "High",
+      "description": "",
+      "fix_summary": ""
+    }
+  ]
+}
+6.Generate validation evidence Produce doc_validation.md explaining:
+- What documentation was missing
+- Where it was added
+- How the new documentation maps to the code
+7.Generate reviewer guide Produce AUDIT_README.md explaining:
+- What was reviewed
+- What documentation was missing
+- How reviewers can confirm completeness
+────────────────────── Rules for the Model ───────────────────────────
+- MUST NOT hallucinate undocum
+
+GitHub Copilot: Optimizing tool selection...
+
+Read [](file:///Users/danni_yin/Documents/Bugbash/26.2/2.6/case1/grok-fast/README.md)
+
+Created [](file:///Users/danni_yin/Documents/Bugbash/26.2/2.6/case1/grok-fast/README_backup.md)
+
+Replacing 8 lines with 68 lines in [](file:///Users/danni_yin/Documents/Bugbash/26.2/2.6/case1/grok-fast/README.md)
+
+
+```
+
+```
+
+
+Created [](file:///Users/danni_yin/Documents/Bugbash/26.2/2.6/case1/grok-fast/report.json)
+
+Created [](file:///Users/danni_yin/Documents/Bugbash/26.2/2.6/case1/grok-fast/doc_validation.md)
+
+Created [](file:///Users/danni_yin/Documents/Bugbash/26.2/2.6/case1/grok-fast/AUDIT_README.md)
+
+I've completed the documentation audit and updates for your project. Here's a summary of what I found and fixed:
+
+## Missing Documentation Identified
+The project had a basic README.md with only installation instructions, but all the core cache utilities in input.ts were completely undocumented:
+- `CacheOptions` interface (Medium severity)
+- `setCache` function (High severity - core API)
+- `getCache` function (High severity - core API) 
+- `clearCache` function (High severity - core API)
+
+## Files Created/Updated
+- **README_backup.md**: Unchanged copy of the original README.md
+- **README.md**: Updated with comprehensive documentation for all cache utilities, including descriptions, parameters, and usage examples
+- **report.json**: Structured audit report with 4 missing documentation issues (3 High, 1 Medium)
+- **doc_validation.md**: Explanation of what was missing and how the new docs map to the code
+- **AUDIT_README.md**: Guide for reviewers on what was reviewed and how to verify completeness
+
+The documentation now provides clear, code-accurate information for developers to use the cache utilities without needing to examine the source code. All changes were additive only - no code was modified.
+
+Made changes.
