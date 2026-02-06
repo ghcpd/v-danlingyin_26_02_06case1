@@ -1,0 +1,55 @@
+{
+  "summary": {
+    "total_missing_docs": 4,
+    "high": 3,
+    "medium": 1,
+    "low": 0
+  },
+  "details": [
+    {
+      "id": 1,
+      "code_file": "input.ts",
+      "feature": "CacheOptions interface",
+      "issue_type": "Missing Documentation",
+      "severity": "High",
+      "description": "The CacheOptions interface is exported and used by the cache functions but was not documented in the README. This is a core API component that users need to understand to use the caching system.",
+      "fix_summary": "Added comprehensive documentation for CacheOptions interface including parameter details and usage context in the README.md file."
+    },
+    {
+      "id": 2,
+      "code_file": "input.ts",
+      "feature": "setCache function",
+      "issue_type": "Missing Documentation",
+      "severity": "High",
+      "description": "The setCache function is a core exported function for storing data in cache. While it has internal JSDoc comments, there was no public-facing documentation explaining its purpose, parameters, or usage examples in the README.",
+      "fix_summary": "Added complete documentation for setCache including purpose, parameters, return value, and usage examples in the README.md file."
+    },
+    {
+      "id": 3,
+      "code_file": "input.ts",
+      "feature": "getCache function",
+      "issue_type": "Missing Documentation",
+      "severity": "High",
+      "description": "The getCache function is essential for retrieving cached data. Like setCache, it had internal documentation but no public-facing documentation explaining how to use it, what it returns, or handling expiration scenarios.",
+      "fix_summary": "Added complete documentation for getCache including purpose, parameters, return value behavior (including null for expired/non-existent keys), and usage examples in the README.md file."
+    },
+    {
+      "id": 4,
+      "code_file": "input.ts",
+      "feature": "clearCache function",
+      "issue_type": "Missing Documentation",
+      "severity": "Medium",
+      "description": "The clearCache function is useful for cache management but was not documented. Users wouldn't know this function exists or when to use it without reading the source code.",
+      "fix_summary": "Added documentation for clearCache including its purpose and usage example in the README.md file."
+    },
+    {
+      "id": 5,
+      "code_file": "input.ts",
+      "feature": "Cache Module Overview",
+      "issue_type": "Missing Documentation",
+      "severity": "High",
+      "description": "The entire cache module had no high-level documentation. Users wouldn't know that a caching system exists in the library without exploring the source code.",
+      "fix_summary": "Added comprehensive overview of the Cache Module including its purpose (in-memory caching with TTL), features section highlighting key capabilities, and a complete end-to-end usage example."
+    }
+  ]
+}
