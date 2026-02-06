@@ -1,0 +1,47 @@
+{
+  "summary": {
+    "total_missing_docs": 4,
+    "high": 2,
+    "medium": 2,
+    "low": 0
+  },
+  "details": [
+    {
+      "id": 1,
+      "code_file": "input.ts",
+      "feature": "setCache",
+      "issue_type": "Missing Documentation",
+      "severity": "High",
+      "description": "Function exported by the module to store a value with a TTL. Core write API for the cache.",
+      "fix_summary": "Added `Cache API` section to README.md documenting `setCache`, its parameters, and usage examples."
+    },
+    {
+      "id": 2,
+      "code_file": "input.ts",
+      "feature": "getCache",
+      "issue_type": "Missing Documentation",
+      "severity": "High",
+      "description": "Function exported by the module to retrieve a cached value and handle expiration.",
+      "fix_summary": "Added `Cache API` section to README.md documenting `getCache`, return semantics, and lazy expiration behavior."
+    },
+    {
+      "id": 3,
+      "code_file": "input.ts",
+      "feature": "CacheOptions",
+      "issue_type": "Missing Documentation",
+      "severity": "Medium",
+      "description": "Interface describing cache configuration (TTL). Important for correct usage of `setCache`.
+",
+      "fix_summary": "Documented `CacheOptions` in README.md and showed how to pass `ttl` in milliseconds."
+    },
+    {
+      "id": 4,
+      "code_file": "input.ts",
+      "feature": "clearCache",
+      "issue_type": "Missing Documentation",
+      "severity": "Medium",
+      "description": "Clears all entries from the in-memory cache; useful for tests or memory management.",
+      "fix_summary": "Documented `clearCache` in README.md and included an example of usage."
+    }
+  ]
+}

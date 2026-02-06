@@ -1,0 +1,139 @@
+gpt5-mini :
+User: 
+Prompt — Documentation & Knowledge (Missing Docs)
+You are a senior technical writer and software engineer.
+Your task is to review the provided project files and identify missing documentation, where important features or APIs exist in the codebase but are NOT documented at all.
+This task focuses on detecting documentation gaps, not outdated content.
+──────────────────────Your Responsibilities─────────────────────
+1.Identify missing documentation
+- Scan all documentation files (README.md, docs/*.md if any)
+- Scan source code files
+- Identify features, modules, or APIs that:
+- Exist in code
+- Are used or exported
+- BUT are completely undocumented
+2.For each missing documentation issue, provide:
+- Code file name
+- Feature / API name
+- Why this feature is considered "major"
+- Confirmation that no documentation exists for it
+3.Classify each issue For every missing documentation item:
+- Issue type: Missing Documentation
+- Severity:
+- High: Core API or critical feature with no docs
+- Medium: Important helper or module with no docs
+- Low: Minor utility missing documentation
+4.Update documentation Produce:
+- README_backup.md → unchanged copy of the original README.md
+- README.md → updated documentation that includes:
+- Clear explanation of the missing feature/API
+- Usage examples
+- Any important parameters or behaviors
+Rules:
+- Do NOT change any code
+- Only add missing documentation
+- Do NOT invent features not present in code
+5.Generate documentation audit report Produce report.json using this structure:
+{
+  "summary": {
+    "total_missing_docs": 0,
+    "high": 0,
+    "medium": 0,
+    "low": 0
+  },
+  "details": [
+    {
+      "id": 1,
+      "code_file": "",
+      "feature": "",
+      "issue_type": "Missing Documentation",
+      "severity": "High",
+      "description": "",
+      "fix_summary": ""
+    }
+  ]
+}
+6.Generate validation evidence Produce doc_validation.md explaining:
+- What documentation was missing
+- Where it was added
+- How the new documentation maps to the code
+7.Generate reviewer guide Produce AUDIT_README.md explaining:
+- What was reviewed
+- What documentation was missing
+- How reviewers can confirm completeness
+────────────────────── Rules for the Model ───────────────────────────
+- MUST NOT hallucinate undocum
+
+GitHub Copilot: Optimizing tool selection...I'll create a short plan (todo list) for the documentation updates.
+
+Created 5 todos
+
+Now I'll add the README backup and the new documentation files.
+
+Using "Apply Patch"
+
+I'm going to create a backup and then update README.md, plus add the audit artifacts.
+
+Generating patch (13 lines) in [](file:///Users/danni_yin/Documents/Bugbash/26.2/2.6/case1/gpt5-mini/README_backup.md)
+
+
+```
+
+```
+
+
+Generating patch (63 lines) in [](file:///Users/danni_yin/Documents/Bugbash/26.2/2.6/case1/gpt5-mini/README.md)
+
+Read [](file:///Users/danni_yin/Documents/Bugbash/26.2/2.6/case1/gpt5-mini/README.md)
+
+Now I'll replace the existing README.md (which contained extra markdown fencing) with the expanded documentation.
+
+Generating patch (64 lines) in [](file:///Users/danni_yin/Documents/Bugbash/26.2/2.6/case1/gpt5-mini/README.md)
+
+Read [](file:///Users/danni_yin/Documents/Bugbash/26.2/2.6/case1/gpt5-mini/README.md)
+
+Generating patch (3 lines) in [](file:///Users/danni_yin/Documents/Bugbash/26.2/2.6/case1/gpt5-mini/README.md)
+
+Generating patch (54 lines) in [](file:///Users/danni_yin/Documents/Bugbash/26.2/2.6/case1/gpt5-mini/README.md)
+
+
+```
+
+```
+Now I'll add the audit JSON and supporting documentation files.
+
+Generating patch (51 lines) in [](file:///Users/danni_yin/Documents/Bugbash/26.2/2.6/case1/gpt5-mini/report.json)
+
+
+```
+
+```
+
+
+Generating patch (36 lines) in [](file:///Users/danni_yin/Documents/Bugbash/26.2/2.6/case1/gpt5-mini/doc_validation.md)
+
+
+```
+
+```
+
+
+Generating patch (41 lines) in [](file:///Users/danni_yin/Documents/Bugbash/26.2/2.6/case1/gpt5-mini/AUDIT_README.md)
+
+
+```
+
+```
+Updating the todo list to mark tasks completed.
+
+Completed: *Create README backup* (1/5)
+
+Done.
+
+- Created backup: README_backup.md  
+- Updated docs: README.md (added Cache API, examples)  
+- Added audit artifacts: report.json, doc_validation.md, AUDIT_README.md
+
+Next step: run any review or request edits to the README examples or severity classifications.
+
+Made changes.
