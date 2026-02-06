@@ -1,0 +1,46 @@
+{
+  "summary": {
+    "total_missing_docs": 4,
+    "high": 3,
+    "medium": 1,
+    "low": 0
+  },
+  "details": [
+    {
+      "id": 1,
+      "code_file": "input.ts",
+      "feature": "CacheOptions interface",
+      "issue_type": "Missing Documentation",
+      "severity": "Medium",
+      "description": "The CacheOptions interface is exported and defines the configuration for cache TTL, but is completely undocumented in any project documentation.",
+      "fix_summary": "Added a section in README.md documenting the CacheOptions interface, including its properties and purpose."
+    },
+    {
+      "id": 2,
+      "code_file": "input.ts",
+      "feature": "setCache function",
+      "issue_type": "Missing Documentation",
+      "severity": "High",
+      "description": "The setCache function is a core API for storing data in the cache with TTL, exported and critical for the caching functionality, but has no documentation.",
+      "fix_summary": "Added documentation for setCache in README.md, including parameters, behavior, and a usage example."
+    },
+    {
+      "id": 3,
+      "code_file": "input.ts",
+      "feature": "getCache function",
+      "issue_type": "Missing Documentation",
+      "severity": "High",
+      "description": "The getCache function is a core API for retrieving cached data, exported and essential for using the cache, but is completely undocumented.",
+      "fix_summary": "Added documentation for getCache in README.md, including parameters, return value, and a usage example."
+    },
+    {
+      "id": 4,
+      "code_file": "input.ts",
+      "feature": "clearCache function",
+      "issue_type": "Missing Documentation",
+      "severity": "High",
+      "description": "The clearCache function is a core API for clearing all cached data, exported and important for cache management, but has no documentation.",
+      "fix_summary": "Added documentation for clearCache in README.md, including its purpose and a usage example."
+    }
+  ]
+}
